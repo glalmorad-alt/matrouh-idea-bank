@@ -1,0 +1,6 @@
+{
+  "name": "بنك أفكار مطروح",
+  "description": "منصة رقمية تفاعلية تجمع أفكار ومبادرات أبناء محافظة مطروح لتطوير الخدمات والتنمية المستدامة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
